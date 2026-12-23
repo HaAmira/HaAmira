@@ -25,7 +25,7 @@
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Intervio** | AI mock interview platform with role-specific simulations, automated scoring, and structured feedback via Groq (Llama 3.3 70B). | React, Node.js, Express, MongoDB, JWT, Groq | [Live](https://interview-prep-phi-two.vercel.app) · [Code](https://github.com/HaAmira/interview-prep) |
-| **FindBest** | Multi-platform product search engine with parallel scraping across 7+ e-commerce sites and a 3-stage LLM semantic search pipeline. | React, Node.js, Puppeteer, Cheerio, Groq | [Demo](https://drive.google.com/file/d/1vqGwaJhrKFz_YiCrr8RRXGosbyvgaMlK/view?usp=sharing) · [Code](https://github.com/HaAmira/Find-Best) |
+| **FindBest** | Multi-platform product search engine with parallel scraping across 7+ e-commerce sites and a 3-stage LLM semantic search pipeline. | React, Node.js, Puppeteer, Cheerio, Groq | [Demo](https://drive.google.com/file/d/1KPzqfEjJc2s17vki2EjCfQb39YWk1V2M/view) · [Code](https://github.com/HaAmira/Find-Best) |
 | **Qwiklee** | Full-stack e-commerce app with 50+ listings, Google/credential OAuth, cart, payment gateway, and product reviews. | React, Node.js, MongoDB, Tailwind, MUI | [Live](https://qwiklee-full-stack-v9ov.vercel.app/) · [Code](https://github.com/HaAmira/Qwiklee-Full-Stack) |
 
 ---
